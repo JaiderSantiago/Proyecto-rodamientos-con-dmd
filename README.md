@@ -8,7 +8,7 @@ Autores: Dilan, Yaxel y Jaider.
 **Objetivo.** Aplicar DMD estándar a señales de vibración del CWRU Bearing Data Center (normal, falla en pista interna, en bola y en pista externa) para establecer una línea base reproducible.
 
 - Video: _pegar aquí el enlace_
-- Notebook en Colab: `https://colab.research.google.com/github/USUARIO/REPO/blob/main/DMD_CWRU_Resultados.ipynb` _(reemplazar USUARIO y REPO)_
+- Notebook en Colab: [Abrir en Colab](https://colab.research.google.com/github/JaiderSantiago/Proyecto-rodamientos-con-dmd/blob/main/DMD_CWRU_Resultados.ipynb) · [Repositorio](https://github.com/JaiderSantiago/Proyecto-rodamientos-con-dmd)
 
 ## Qué hace el notebook
 
