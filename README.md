@@ -1,7 +1,7 @@
 # DMD estándar como línea base para señales de vibración de rodamientos (CWRU)
 
 Proyecto de **Metodología de la Investigación** – Universidad Distrital Francisco José de Caldas.
-Autores: Dilan, Yaxel y Jaider.
+Autores: Jaider, Dilan y Yaxel.
 
 **Pregunta de investigación.** ¿Cómo permiten los patrones dinámicos extraídos con la Descomposición Modal Dinámica (DMD) diferenciar el estado normal de los distintos tipos de falla de un rodamiento?
 
